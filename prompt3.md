@@ -1,0 +1,1 @@
+Sugiereme formas de testear el codigo de este proyecto. No me interesa testear librerias externas (React, Next.js) sino las funcionalidades que ya existen: Si aprieto el boton "Crear Post" voy a la página que espero?
