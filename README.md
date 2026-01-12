@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Introducción a Claude Code
 
-## Getting Started
+## Paso 0: Requisitos
 
-First, run the development server:
+- Claude Code configurado.
+- Node.js actualizado.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Paso 1: Configuración de Claude.md
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Descargar el repositorio y hacer correr `/init` en claude para conseguir el CLAUDE.md inicial.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Paso 2: Instalar dependencias y .next
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Instalar dependencias con npm install. Podemos hacer `npm run dev` para que automáticamente se genere .next/ y para ver que es un proyecto vació de next.js.
 
-## Learn More
+## Paso 3: Empezamos con los primeros pasos
 
-To learn more about Next.js, take a look at the following resources:
+Inicializamos claude y le pedimos que crea una carpeta componentes en el raiz del proyecto. Para ello vemos que quiere usar bash mkdir, el cual no tiene permiso y nos lo pedirá. ESC para cortar proceso
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Activamos el modo _accept edits on_ y se lo volvemos a pedir. La carpeta aparece sin pedirnos permiso. Quitamos el modo auto edit on.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Borramos y le pedimos lo siguiente: "Create me a .claude/settings.json file where you give yourself permission to run the bash command mkdir". Podemos ver como nos pide permiso de creación de fichero y de escriptura.
 
-## Deploy on Vercel
+## Paso 4: Nuestra primera feature
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Le pedimos a claude que corra el prompt1.md utilizando `@prompt1.md`. Veremos que nos diseña el componente React descrito en el prompt, aceptamos los cambios.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Paso 5: Mejoramos la app
+
+Le pedimos que corra el prompt2.md en modo plan. Nos mostrará una serie de cambios necesarios para la mejora. 
