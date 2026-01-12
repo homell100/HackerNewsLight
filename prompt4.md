@@ -1,0 +1,1 @@
+Quiero poder logearme en la página. Quiero que sea una implementación sencilla. Quiero que los likes vayan por usuario.

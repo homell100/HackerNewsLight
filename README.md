@@ -28,3 +28,16 @@ Le pedimos a claude que corra el prompt1.md utilizando `@prompt1.md`. Veremos qu
 ## Paso 5: Mejoramos la app
 
 Le pedimos que corra el prompt2.md en modo plan. Nos mostrará una serie de cambios necesarios para la mejora. 
+
+## Paso 6:
+
+Añadimos trazabilidad y automatización con GitHub. Para ello primero necesitamos eta autenticados con github. `gh auth status` para comprobar nuestra cuenta. Hacemos `gh auth login` y escogemos la forma de autentificarnos.
+
+Tenemos una nueva funcionalidad en prompt4.md que describe un sistema de login. La descripción es un poco pobre, como la mejorarías?
+
+Una vez hayamos modificado el prompt4.md podemos crear automaticamente un issue en github usando el siguiente comando `/create_github_issue @prompt4.md` (Que es custom, al estar definido en .claude/commands/create_github_issue.md).
+
+Hasta ahora hemos hecho los cambios pero ha habido nula verificación que los cambios son correctos más que la comprobación manual. Vamos a mejorar eso, pidiendole a Claud que modifique el issue con la siguiente petición:
+`Quiero añadir un test con Playwright sobre este issue donde vaya a /login, entre con unas credenciales por defecto y compruebe que hemos vuelto a /posts y que estamos logeados. Muestrame el plan antes de hacer ningún cambio.` 
+
+Una vez nos guste el plan le podemos decir como opción custom que modifique el issue 1 para añadir todos estos pasos como una sección mas llamada testing.
