@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# prisma
+*.db
+
+# playwright
+/playwright-report/
+/test-results/
+
+# temp/debug files
+tmpclaude-*
+check-users.ts
+test-auth.ts
+test-bcrypt.ts
